@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Sicherheit: nur eigene Dateien erlaubt, kein JavaScript, keine fremden Server -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Getränkekarte – Asia Haus Hui Chun Yuan</title>
+  <meta name="theme-color" content="#cf2329">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopf klein">
+    <a href="index.html" aria-label="Zur Startseite">
+      <img class="kranich" src="img/logo-kranich.jpg" alt="" width="72" height="72">
+      <span>
+        <span class="name">Asia Haus<br>Hui Chun Yuan</span>
+        <img class="schrift" src="img/logo-schrift.jpg" alt="回春园" width="1000" height="202">
+      </span>
+    </a>
+  </header>
+  <div class="muster" aria-hidden="true"></div>
+
+  <main>
+    <h1>Getränkekarte <span>Drinks</span></h1>
+
+    <nav class="kategorien">
+      <a href="#softdrinks">Softdrinks</a>
+      <a href="#saefte">Säfte</a>
+      <a href="#wasser">Wasser &amp; Soda</a>
+      <a href="#asiatisch">Asiatisch</a>
+      <a href="#energy">Energy</a>
+      <a href="#wein">Wein</a>
+      <a href="#bier">Bier</a>
+      <a href="#tee">Tee</a>
+      <a href="#kaffee">Kaffee</a>
+    </nav>
+
+    <!--
+      SO ÄNDERST DU DIE KARTE:
+      Jedes Getränk ist ein <li> ... </li> Block:
+        <b>  = deutscher Name     <i>  = chinesischer Name     <em> = englischer Name
+        <sup> = Allergene
+        Zwei Größen: Mengen und Preise mit <br> trennen (gleiche Reihenfolge!).
+      Zum Hinzufügen einen Block kopieren und ändern.
+    -->
+
+    <div class="spalten">
+    <section class="gruppe" id="softdrinks">
+      <h2>Softdrinks <span>soft drinks</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Coca-Cola Original</b></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Coca-Cola Zero</b></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Sprite</b></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Fanta</b></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Almdudler</b><i>奥地利 草本汽水</i><em>austrian herbal lemonade</em></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>IcedTea Pfirsich</b></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>IcedTea Zitrone</b></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="saefte">
+      <h2>Säfte <span>juices</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Apfelsaft</b><i>苹果汁</i><em>apple juice</em></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,20</span></li>
+        <li><span class="getraenk"><b>Orangensaft</b><i>橙汁</i><em>orange juice</em></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,20</span></li>
+        <li><span class="getraenk"><b>Lycheesaft</b><i>荔枝饮料</i><em>lychee juice</em></span><span class="menge">0,25 l<br>0,5 l</span><span class="preis">€ 3,90<br>€ 5,50</span></li>
+        <li><span class="getraenk"><b>Mangosaft</b><i>芒果汁</i><em>mango juice</em></span><span class="menge">0,25 l<br>0,5 l</span><span class="preis">€ 3,90<br>€ 5,50</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="wasser">
+      <h2>Wasser &amp; Soda <span>water &amp; soda</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Römerquelle Prickelnd / Still</b><i>气泡矿泉水 / 无气矿泉水</i><em>non- / sparkling mineral water</em></span><span class="menge">0,5 l</span><span class="preis">€ 2,50</span></li>
+        <li><span class="getraenk"><b>Soda</b><i>苏打水</i><em>soda water</em></span><span class="menge">0,25 l<br>0,5 l</span><span class="preis">€ 1,90<br>€ 3,50</span></li>
+        <li><span class="getraenk"><b>Soda Zitrone</b><i>苏打柠檬水</i><em>fresh lemon soda</em></span><span class="menge">0,25 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Soda Himbeere</b><i>覆盆子苏打水</i><em>raspberry soda</em></span><span class="menge">0,25 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Soda Lychee</b><i>荔枝苏打水</i><em>lychee soda</em></span><span class="menge">0,25 l<br>0,5 l</span><span class="preis">€ 3,20<br>€ 4,90</span></li>
+        <li><span class="getraenk"><b>Soda Mango</b><i>芒果苏打水</i><em>mango soda</em></span><span class="menge">0,25 l<br>0,5 l</span><span class="preis">€ 3,20<br>€ 4,90</span></li>
+        <li><span class="getraenk"><b>Apfelsaft gespritzt</b><i>气泡苹果汁</i><em>apple juice with soda</em></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Orangensaft gespritzt</b><i>气泡橙汁</i><em>orange juice with soda</em></span><span class="menge">0,33 l<br>0,5 l</span><span class="preis">€ 2,90<br>€ 4,50</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="asiatisch">
+      <h2>Asiatische Spezialitäten <span>asian specialties</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Aloe Vera King</b><i>芦荟饮料</i></span><span class="menge">0,5 l</span><span class="preis">€ 4,50</span></li>
+        <li><span class="getraenk"><b>Kokosmilch</b><i>椰奶</i><em>coconut milk</em></span><span class="menge">0,33 l</span><span class="preis">€ 3,90</span></li>
+        <li><span class="getraenk"><b>Wang Lao Ji – Walovi</b><i>王老吉</i>chin. Kräutertee-Limonade<em>chinese herbal tea drink</em></span><span class="menge">0,25 l</span><span class="preis">€ 3,90</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="energy">
+      <h2>Energy Drinks <span>energy drinks</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Red Bull Original</b><i>红牛</i><em>energy drink original</em></span><span class="menge">0,25 l</span><span class="preis">€ 3,90</span></li>
+        <li><span class="getraenk"><b>Red Bull Sugarfree</b><i>无糖红牛</i><em>energy drink sugarfree</em></span><span class="menge">0,25 l</span><span class="preis">€ 3,90</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="wein">
+      <h2>Wein <span>wine</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Rotwein <sup>O</sup></b><i>红酒</i><em>red wine</em></span><span class="menge">1/8 l<br>1/4 l</span><span class="preis">€ 2,50<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Weißwein <sup>O</sup></b><i>白葡萄酒</i><em>white wine</em></span><span class="menge">1/8 l<br>1/4 l</span><span class="preis">€ 2,50<br>€ 4,50</span></li>
+        <li><span class="getraenk"><b>Roter Spritzer <sup>O</sup></b><i>红酒冲</i><em>red wine spritz</em></span><span class="menge">1/4 l</span><span class="preis">€ 3,90</span></li>
+        <li><span class="getraenk"><b>Weißer Spritzer <sup>O</sup></b><i>白葡萄酒冲</i><em>white wine spritz</em></span><span class="menge">1/4 l</span><span class="preis">€ 3,90</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="bier">
+      <h2>Bier <span>beer</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Wieselburger <sup>A</sup></b><i>奥地利啤酒</i><em>wieselburger beer</em></span><span class="menge">0,5 l</span><span class="preis">€ 3,90</span></li>
+        <li><span class="getraenk"><b>Gösser <sup>A</sup></b><i>奥地利啤酒</i><em>gösser beer</em></span><span class="menge">0,5 l</span><span class="preis">€ 3,90</span></li>
+        <li><span class="getraenk"><b>Alkoholfreies Bier <sup>A</sup></b><i>无酒精啤酒</i><em>non-alcoholic beer</em></span><span class="menge">0,5 l</span><span class="preis">€ 3,90</span></li>
+        <li><span class="getraenk"><b>Radler Natur <sup>A</sup></b><i>香迪啤酒</i><em>beer drink (shandy)</em></span><span class="menge">0,5 l</span><span class="preis">€ 3,90</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="tee">
+      <h2>Tee <span>tea</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Grüntee Natur</b><i>绿茶</i><em>green tea natural</em></span><span class="menge">0,4 l</span><span class="preis">€ 3,50</span></li>
+        <li><span class="getraenk"><b>Jasmintee Natur</b><i>茉莉花茶</i><em>jasmine tea natural</em></span><span class="menge">0,4 l</span><span class="preis">€ 3,50</span></li>
+        <li><span class="getraenk"><b>Chrysanthemen Tee Natur</b><i>菊花茶</i><em>chrysanthemum tea</em></span><span class="menge">0,4 l</span><span class="preis">€ 3,50</span></li>
+        <li><span class="getraenk"><b>Ingwertee hausgemacht</b><i>自做姜茶</i><em>homemade ginger tea</em></span><span class="menge">0,4 l</span><span class="preis">€ 3,50</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe" id="kaffee">
+      <h2>Kaffee <span>coffee</span></h2>
+      <ul class="karte">
+        <li><span class="getraenk"><b>Espresso</b><i>浓缩咖啡</i><em>black strong coffee</em></span><span class="menge"></span><span class="preis">€ 2,90</span></li>
+        <li><span class="getraenk"><b>Kleiner Brauner <sup>G</sup></b><i>小棕咖啡</i><em>coffee with milk</em></span><span class="menge"></span><span class="preis">€ 3,50</span></li>
+        <li><span class="getraenk"><b>Melange <sup>G</sup></b><i>维也纳混合咖啡</i><em>espresso-based coffee with milk and milk foam</em></span><span class="menge"></span><span class="preis">€ 3,90</span></li>
+      </ul>
+    </section>
+    </div>
+
+    <p class="hinweis">
+      Allergene: A = Gluten · G = Milch / Laktose · O = Sulfite<br>
+      Alle Preise in Euro inkl. MwSt. · All prices in euro incl. VAT
+    </p>
+    <p class="mitte"><a class="zurueck" href="index.html">← Startseite</a></p>
+  </main>
+
+  <footer>
+    <p class="zh">回春园</p>
+    © Asia Haus Hui Chun Yuan
+  </footer>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Sicherheit: nur eigene Dateien erlaubt, kein JavaScript, keine fremden Server -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Speisekarte – Asia Haus Hui Chun Yuan 回春园</title>
+  <meta name="description" content="Speisekarte vom Asia Haus Hui Chun Yuan: Mittagsmenü, Vorspeisen, Dim Sum, Hauptspeisen, Sushi, Bento und Desserts">
+  <meta name="theme-color" content="#cf2329">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopf klein">
+    <a href="index.html" aria-label="Zur Startseite">
+      <img class="kranich" src="img/logo-kranich.jpg" alt="" width="72" height="72">
+      <span>
+        <span class="name">Asia Haus<br>Hui Chun Yuan</span>
+        <img class="schrift" src="img/logo-schrift.jpg" alt="回春园" width="1000" height="202">
+      </span>
+    </a>
+  </header>
+  <div class="muster" aria-hidden="true"></div>
+
+  <main class="speisekarte">
+    <h1>Speisekarte <span>Menu</span></h1>
+
+    <nav class="kategorien" aria-label="Kategorien">
+      <a href="#mittag">Mittag</a>
+      <a href="#vorspeisen">Vorspeisen</a>
+      <a href="#dimsum">Dim Sum</a>
+      <a href="#hauptspeisen">Hauptspeisen</a>
+      <a href="#spezialitaeten">Spezialitäten</a>
+      <a href="#reis-nudeln">Reis &amp; Nudeln</a>
+      <a href="#ramen">Ramen</a>
+      <a href="#sushi-maki">Sushi</a>
+      <a href="#bento">Bento</a>
+      <a href="#beilagen-desserts">Desserts</a>
+      <a href="#allergene">Allergene</a>
+    </nav>
+
+    <p class="legende"><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span> scharf · spicy &nbsp;&nbsp; <span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span> vegetarisch · vegetarian</p>
+
+    <!--
+      SO ÄNDERST DU DIE KARTE:
+      Jedes Gericht ist ein <li> ... </li> Block:
+        <span class="nr"> = Nummer     <b> = Name     <sup> = Allergene
+        <i> = Chinesisch     <small> = Zusatz Deutsch     <em> = Englisch
+        Symbole: &lt;span class="ic scharf" role="img" aria-label="scharf" title="scharf"&gt;&lt;/span&gt;
+                 &lt;span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"&gt;&lt;/span&gt;
+      Zum Hinzufügen einen Block kopieren und ändern.
+    -->
+
+    <h2 class="abschnitt" id="mittag">Mittagsmenü <span>Lunch Menu</span></h2>
+    <section class="gruppe speisen" id="mittagsmenue">
+      <p class="notiz">mit pikanter Suppe oder 4 Mini-Frühlingsrollen, dazu Jasminreis · with hot &amp; sour soup or 4 mini spring rolls, served with jasmine rice<br><strong>Mo, Mi–Fr, 11:30–14:30 · ausgenommen Feiertage</strong> · Mon, Wed–Fri, 11:30–14:30 · except public holidays</p>
+      <ul class="karte">
+        <li><span class="nr">M1</span><span class="gericht"><b>Acht Schätze <sup>AEF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>八宝辣酱</i><em>eight treasures</em></span><span class="preis">€ 11,50</span></li>
+        <li><span class="nr">M2</span><span class="gericht"><b>Szechuan Huhn <sup>AF</sup></b><i>四川鸡</i><em>szechuan-style chicken</em></span><span class="preis">€ 11,50</span></li>
+        <li><span class="nr">M3</span><span class="gericht"><b>Hühnerfleisch mit Currysauce <sup>A</sup></b><i>咖喱鸡</i><em>chicken with curry sauce</em></span><span class="preis">€ 10,90</span></li>
+        <li><span class="nr">M4</span><span class="gericht"><b>Knuspriges Huhn mit Knoblauchsauce <sup>ABFN</sup></b><i>香酥鸡</i><em>crispy chicken with garlic sauce</em></span><span class="preis">€ 10,90</span></li>
+        <li><span class="nr">M5</span><span class="gericht"><b>Ente mit Roter-Thai-Currysauce <sup>AG</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>泰国鸭</i><em>crispy duck with red thai curry sauce</em></span><span class="preis">€ 12,50</span></li>
+        <li><span class="nr">M6</span><span class="gericht"><b>Knusprige Ente mit Sojasprossen <sup>AF</sup></b><i>香酥鸭</i><em>crispy duck with bean sprouts</em></span><span class="preis">€ 12,50</span></li>
+        <li><span class="nr">M7</span><span class="gericht"><b>Rindfleisch mit Gemüse <sup>AF</sup></b><i>什锦牛肉</i><em>beef with vegetables</em></span><span class="preis">€ 12,50</span></li>
+        <li><span class="nr">M8</span><span class="gericht"><b>Rindfleisch mit Zwiebeln <sup>AF</sup></b><i>洋葱牛肉</i><em>beef with onions</em></span><span class="preis">€ 12,50</span></li>
+        <li><span class="nr">M9</span><span class="gericht"><b>Tofu Chop Suey <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>什锦豆腐</i><em>tofu with mixed vegetables</em></span><span class="preis">€ 10,50</span></li>
+        <li><span class="nr">M10</span><span class="gericht"><b>Gebratene Sojasprossen mit Mu-Err und Brokkoli <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>炒木耳豆芽</i><em>fried soy sprouts with mu-err and broccoli</em></span><span class="preis">€ 10,80</span></li>
+        <li><span class="nr">M11</span><span class="gericht"><b>Gebratene Nudeln mit Hühnerfleisch <sup>AF</sup></b><i>鸡肉炒面</i><em>fried noodles with chicken</em></span><span class="preis">€ 10,20</span></li>
+        <li><span class="nr">M12</span><span class="gericht"><b>Gebratene Nudeln mit Gemüse <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>什锦炒面</i><em>fried noodles with vegetables</em></span><span class="preis">€ 9,50</span></li>
+        <li><span class="nr">M13</span><span class="gericht"><b>Eierreis mit Hühnerfleisch <sup>ACF</sup></b><i>鸡肉炒饭</i><em>egg fried rice with chicken</em></span><span class="preis">€ 10,20</span></li>
+        <li><span class="nr">M14</span><span class="gericht"><b>Eierreis mit Gemüse <sup>ACF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>什锦炒饭</i><em>egg fried rice with vegetables</em></span><span class="preis">€ 9,50</span></li>
+      </ul>
+    </section>
+    <h2 class="abschnitt" id="vorspeisen">Vorspeisen <span>Starters</span></h2>
+    <section class="gruppe speisen" id="suppen">
+      <h3>Suppen <span>soups</span></h3>
+      <div class="fotos">
+        <figure><img src="img/sk-5.jpg" alt="Wan-Tan Suppe" loading="lazy"><figcaption><span>5</span> Wan-Tan Suppe</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">1</span><span class="gericht"><b>Miso-Suppe <sup>F</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>味噌汤</i><small>Suppe mit japanischer Sojapaste, Tofu und Pyropia</small><em>soup with japanese soy paste, tofu and pyropia</em></span><span class="preis">€ 3,90</span></li>
+        <li><span class="nr">2</span><span class="gericht"><b>Pikante Suppe <sup>CF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>酸辣汤</i><em>hot &amp; sour soup</em></span><span class="preis">€ 3,90</span></li>
+        <li><span class="nr">3</span><span class="gericht"><b>Eierblumensuppe mit Gemüse <sup>CF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>蔬菜蛋花汤</i><em>egg flower soup with vegetables</em></span><span class="preis">€ 3,90</span></li>
+        <li><span class="nr">4</span><span class="gericht"><b>Hühnersuppe mit Nudeln <sup>AF</sup></b><i>鸡肉汤面</i><em>chicken soup with noodles</em></span><span class="preis">€ 4,10</span></li>
+        <li><span class="nr">5</span><span class="gericht"><b>Wan-Tan Suppe <sup>AF</sup></b><i>小份馄饨汤</i><small>4 Stk. gefüllte Teigtaschen mit klarer Suppe</small><em>4 pcs. wontons in clear broth</em></span><span class="preis">€ 4,90</span></li>
+        <li><span class="nr">6</span><span class="gericht"><b>Meeresfrüchtesuppe <sup>BCD</sup></b><i>海鲜汤</i><em>seafood soup</em></span><span class="preis">€ 4,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="salate">
+      <h3>Salate <span>salads</span></h3>
+      <div class="fotos">
+        <figure><img src="img/sk-34.jpg" alt="Pikanter Krautsalat" loading="lazy"><figcaption><span>34</span> Pikanter Krautsalat</figcaption></figure>
+        <figure><img src="img/sk-35.jpg" alt="Edamame" loading="lazy"><figcaption><span>35</span> Edamame</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">31</span><span class="gericht"><b>Avocadosalat <sup>N</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>牛油果沙拉</i><em>avocado salad</em></span><span class="preis">€ 5,90</span></li>
+        <li><span class="nr">32</span><span class="gericht"><b>Wakame-Salat <sup>N</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>海带沙拉</i><em>wakame seaweed salad</em></span><span class="preis">€ 5,90</span></li>
+        <li><span class="nr">33</span><span class="gericht"><b>Gurkensalat nach chinesischer Art <sup>N</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>拍黄瓜</i><em>chinese-style cucumber salad</em></span><span class="preis">€ 4,90</span></li>
+        <li><span class="nr">34</span><span class="gericht"><b>Pikanter Krautsalat <sup>NO</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>辣白菜</i><em>spicy cabbage salad</em></span><span class="preis">€ 3,90</span></li>
+        <li><span class="nr">35</span><span class="gericht"><b>Edamame <sup>F</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>毛豆 (原味)</i><em>edamame</em></span><span class="preis">€ 3,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="klassisch">
+      <h3>Klassische Vorspeisen <span>classic starters</span></h3>
+      <div class="fotos">
+        <figure><img src="img/sk-21.jpg" alt="Hausgemachte Frühlingsrolle" loading="lazy"><figcaption><span>21</span> Hausgemachte Frühlingsrolle</figcaption></figure>
+        <figure><img src="img/sk-24.jpg" alt="Hausgemachte Gyoza" loading="lazy"><figcaption><span>24</span> Hausgemachte Gyoza</figcaption></figure>
+        <figure><img src="img/sk-25.jpg" alt="Tempura-Garnelen" loading="lazy"><figcaption><span>25</span> Tempura-Garnelen</figcaption></figure>
+        <figure><img src="img/garnelen.jpg" alt="Garnelenspieße" loading="lazy"><figcaption><span>27</span> Garnelenspieße</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">20</span><span class="gericht"><b>Mini-Frühlingsrollen <sup>ACN</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>小春卷</i><small>6 Stk.</small><em>mini vegetarian spring rolls (6 pcs.)</em></span><span class="preis">€ 3,50</span></li>
+        <li><span class="nr">21</span><span class="gericht"><b>Hausgemachte Frühlingsrolle <sup>AC</sup></b><i>大春卷</i><small>mit Krautsalat und Rinderfaschiertem</small><em>homemade spring roll with cabbage and minced beef</em></span><span class="preis">€ 3,90</span></li>
+        <li><span class="nr">22</span><span class="gericht"><b>Frittierter Tofu mit Teriyaki-Sauce <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>炸豆腐</i><small>in Scheiben</small><em>deep-fried tofu with teriyaki sauce</em></span><span class="preis">€ 3,90</span></li>
+        <li><span class="nr">23</span><span class="gericht"><b>Gebackene Wan Tan <sup>A</sup></b><i>炸馄饨</i><small>6 Stk.</small><em>baked wonton (6 pcs.)</em></span><span class="preis">€ 5,50</span></li>
+        <li><span class="nr">24</span><span class="gericht"><b>Hausgemachte Gyoza <sup>AN(F)</sup></b><i>饺子</i><small>mit Rind, 6 Stk.</small><em>homemade steamed dumplings with beef (6 pcs.)</em></span><span class="preis">€ 5,50</span></li>
+        <li><span class="nr">25</span><span class="gericht"><b>Tempura-Garnelen <sup>AB</sup></b><i>面包虾</i><small>6 Stk.</small><em>tempura shrimps (6 pcs.)</em></span><span class="preis">€ 5,90</span></li>
+        <li><span class="nr">26</span><span class="gericht"><b>Peking-Entenrollen <sup>AF</sup></b><i>北京鸭卷</i><small>3 Stk.</small><em>peking duck rolls (3 pcs.)</em></span><span class="preis">€ 6,90</span></li>
+        <li><span class="nr">27</span><span class="gericht"><b>Garnelenspieße mit Teriyaki-Sauce <sup>ABFN</sup></b><i>炸虾串</i><small>2 Stk.</small><em>shrimp skewers with teriyaki sauce (2 pcs.)</em></span><span class="preis">€ 6,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="dimsum">
+      <h3>Dim Sum <span>chinese dumplings</span></h3>
+      <div class="fotos">
+        <figure><img src="img/sk-8.jpg" alt="Chaoshou mit Fleisch" loading="lazy"><figcaption><span>8</span> Chaoshou mit Fleisch</figcaption></figure>
+        <figure><img src="img/dimsum.jpg" alt="Hausgemachte Baozi" loading="lazy"><figcaption><span>15</span> Hausgemachte Baozi</figcaption></figure>
+        <figure><img src="img/sk-14.jpg" alt="Bao mit Vanillefüllung" loading="lazy"><figcaption><span>14</span> Bao mit Vanillefüllung</figcaption></figure>
+        <figure><img src="img/sk-16.jpg" alt="Gebackene Garnelentaschen" loading="lazy"><figcaption><span>16</span> Gebackene Garnelentaschen</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">8</span><span class="gericht"><b>Chaoshou mit Fleisch im Chiliöl <sup>AF</sup></b><i>红油抄手</i><small>4 Stk.</small><em>meat-filled dumplings in chili oil (4 pcs.)</em></span><span class="preis">€ 5,70</span></li>
+        <li><span class="nr">9</span><span class="gericht"><b>Chaoshou mit Garnelen im Chiliöl <sup>ABFR</sup></b><i>红油虾饺</i><small>4 Stk.</small><em>shrimp dumplings in chili oil (4 pcs.)</em></span><span class="preis">€ 5,90</span></li>
+        <li><span class="nr">12</span><span class="gericht"><b>Har Gow <sup>BN</sup></b><i>水晶虾饺</i><small>4 Stk., gedämpfte Garnelentaschen aus Reismehl</small><em>steamed shrimp dumplings (4 pcs.)</em></span><span class="preis">€ 5,50</span></li>
+        <li><span class="nr">14</span><span class="gericht"><b>Bao mit Vanillefüllung <sup>ACG</sup></b><i>奶黄包</i><small>3 Stk.</small><em>steamed creamy custard buns (3 pcs.)</em></span><span class="preis">€ 5,10</span></li>
+        <li><span class="nr">15</span><span class="gericht"><b>Hausgemachte Baozi <sup>AN(F)</sup></b><i>包子</i><small>4 Stk.</small><em>homemade bao (4 pcs.)</em></span><span class="preis">€ 5,50</span></li>
+        <li><span class="nr">16</span><span class="gericht"><b>Gebackene Garnelentaschen <sup>ABC</sup></b><i>沙律龙虾饺</i><small>4 Stk.</small><em>fried shrimp dumplings (4 pcs.)</em></span><span class="preis">€ 5,90</span></li>
+      </ul>
+    </section>
+    <h2 class="abschnitt" id="hauptspeisen">Hauptspeisen <span>Main Courses</span></h2>
+    <section class="gruppe speisen" id="rind">
+      <h3>Rindfleisch <span>beef</span></h3>
+      <p class="notiz">mit Reis + € 2,00 · with rice + € 2,00</p>
+      <div class="fotos">
+        <figure><img src="img/sk-40.jpg" alt="mit Gemüse" loading="lazy"><figcaption><span>40</span> mit Gemüse</figcaption></figure>
+        <figure><img src="img/sk-44.jpg" alt="mit Brokkoli" loading="lazy"><figcaption><span>44</span> mit Brokkoli</figcaption></figure>
+        <figure><img src="img/sk-45.jpg" alt="mit Frühlingszwiebeln" loading="lazy"><figcaption><span>45</span> mit Frühlingszwiebeln</figcaption></figure>
+        <figure><img src="img/scharf.jpg" alt="im Chiliöl" loading="lazy"><figcaption><span>46</span> im Chiliöl</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">40</span><span class="gericht"><b>mit Gemüse <sup>AF</sup></b><i>什锦牛肉</i><em>with vegetables</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">41</span><span class="gericht"><b>mit Zwiebeln <sup>AF</sup></b><i>洋葱牛肉</i><em>with onions</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">42</span><span class="gericht"><b>mit Bambus und Pilzen <sup>AF</sup></b><i>双冬牛肉</i><em>with mushrooms and bamboo shoots</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">43</span><span class="gericht"><b>nach Szechuan-Art <sup>AF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>四川牛肉</i><em>szechuan-style</em></span><span class="preis">€ 16,90</span></li>
+        <li><span class="nr">44</span><span class="gericht"><b>mit Brokkoli <sup>AF</sup></b><i>西兰花牛肉</i><em>with broccoli</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">45</span><span class="gericht"><b>mit Frühlingszwiebeln <sup>AF</sup></b><i>葱爆牛肉</i><em>with spring onions</em></span><span class="preis">€ 16,90</span></li>
+        <li><span class="nr">46</span><span class="gericht"><b>Pochiertes Rindfleisch im Chiliöl <sup>AF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>水煮牛肉</i><small>nach Art des Hauses</small><em>home-style poached beef in chili oil</em></span><span class="preis">€ 23,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="huhn">
+      <h3>Hühnerfleisch <span>chicken</span></h3>
+      <p class="notiz">mit Reis + € 2,00 · with rice + € 2,00</p>
+      <div class="fotos">
+        <figure><img src="img/sk-52.jpg" alt="mit Bambus und Pilzen" loading="lazy"><figcaption><span>52</span> mit Bambus und Pilzen</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">50</span><span class="gericht"><b>mit Gemüse <sup>AF</sup></b><i>什锦鸡</i><em>with vegetables</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">51</span><span class="gericht"><b>mit Süß-Sauer-Sauce und Sesam <sup>AN</sup></b><i>甜酸鸡</i><em>with sweet &amp; sour sauce and sesame</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">52</span><span class="gericht"><b>mit Bambus und Pilzen <sup>AF</sup></b><i>双冬鸡</i><em>with bamboo and mushrooms</em></span><span class="preis">€ 13,50</span></li>
+        <li><span class="nr">53</span><span class="gericht"><b>nach Szechuan-Art <sup>AF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>四川鸡</i><em>szechuan-style</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">54</span><span class="gericht"><b>mit Currysauce <sup>A</sup></b><i>咖喱鸡</i><em>with curry sauce</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">55</span><span class="gericht"><b>nach „Gong Bao“-Art <sup>AEF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>宫保鸡丁</i><em>“Gong Bao”-style</em></span><span class="preis">€ 13,50</span></li>
+        <li><span class="nr">56</span><span class="gericht"><b>mit roter Thai-Currysauce <sup>AG</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>泰国鸡</i><em>with red thai curry sauce</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">57</span><span class="gericht"><b>Knuspriges Huhn mit Knoblauchsauce <sup>ABF</sup></b><i>香酥鸡</i><em>crispy chicken with homemade garlic sauce</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">58</span><span class="gericht"><b>mit Ananas <sup>A</sup></b><i>菠萝鸡</i><em>with pineapple</em></span><span class="preis">€ 13,50</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="ente">
+      <h3>Knusprige Ente <span>crispy duck</span></h3>
+      <p class="notiz">mit Reis + € 2,00 · with rice + € 2,00</p>
+      <ul class="karte">
+        <li><span class="nr">60</span><span class="gericht"><b>mit Gemüse <sup>AF</sup></b><i>什锦鸭</i><em>with vegetables</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">61</span><span class="gericht"><b>mit Sojasprossen <sup>AF</sup></b><i>香酥鸭</i><em>with bean sprouts</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">62</span><span class="gericht"><b>mit Bambus und Pilzen <sup>AF</sup></b><i>双冬鸭</i><em>with bamboo and mushroom</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">63</span><span class="gericht"><b>nach Szechuan-Art <sup>AF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>四川鸭</i><em>szechuan-style</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">64</span><span class="gericht"><b>mit roter Thai-Currysauce <sup>AG</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>泰国鸭</i><em>with red thai curry sauce</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">65</span><span class="gericht"><b>mit Ananas <sup>AF</sup></b><i>菠萝鸭</i><em>with pineapple</em></span><span class="preis">€ 15,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="vegetarisch">
+      <h3>Vegetarisch <span>vegetarian</span></h3>
+      <p class="notiz">mit Reis + € 2,00 · with rice + € 2,00</p>
+      <ul class="karte">
+        <li><span class="nr">70</span><span class="gericht"><b>Gebratenes gemischtes Gemüse <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>什锦蔬菜</i><em>wok-fried mixed vegetables</em></span><span class="preis">€ 10,50</span></li>
+        <li><span class="nr">71</span><span class="gericht"><b>Tofu Chop Suey <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>什锦豆腐</i><em>tofu with mixed vegetables</em></span><span class="preis">€ 10,50</span></li>
+        <li><span class="nr">72</span><span class="gericht"><b>Thai Tofu <sup>FG</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>泰国豆腐</i><em>tofu with red thai curry sauce</em></span><span class="preis">€ 11,50</span></li>
+        <li><span class="nr">73</span><span class="gericht"><b>Gebratene Sojasprossen <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>炒木耳豆芽</i><small>mit Mu-Err und Brokkoli</small><em>fried soy bean sprouts with mu-err and broccoli</em></span><span class="preis">€ 11,90</span></li>
+        <li><span class="nr">74</span><span class="gericht"><b>Buddha’s Fastenspeise <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>罗汉斋</i><small>gebratenes gemischtes Gemüse mit Glasnudeln</small><em>wok-fried mixed vegetables with glass noodles</em></span><span class="preis">€ 11,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="garnelen">
+      <h3>Garnelen <span>shrimp</span></h3>
+      <p class="notiz">mit Reis + € 2,00 · with rice + € 2,00</p>
+      <div class="fotos">
+        <figure><img src="img/sk-85.jpg" alt="mit Frühlingszwiebeln" loading="lazy"><figcaption><span>85</span> mit Frühlingszwiebeln</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">81</span><span class="gericht"><b>mit verschiedenem Gemüse <sup>ABF</sup></b><i>什锦大虾</i><em>with mixed vegetables</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">82</span><span class="gericht"><b>mit roter Thai-Currysauce <sup>BG</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>泰国大虾</i><em>with red thai curry sauce</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">83</span><span class="gericht"><b>nach „Gong Bao“-Art <sup>ABEFN</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>宫保大虾</i><em>“Gong Bao”-style</em></span><span class="preis">€ 16,50</span></li>
+        <li><span class="nr">84</span><span class="gericht"><b>Knusprige Garnelen mit Salz und Pfeffer <sup>B</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>椒盐大虾</i><em>crispy shrimps with salt and pepper</em></span><span class="preis">€ 16,50</span></li>
+        <li><span class="nr">85</span><span class="gericht"><b>mit Frühlingszwiebeln <sup>AB</sup></b><i>葱爆大虾</i><em>wok-fried shrimp with spring onions</em></span><span class="preis">€ 16,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="gegrillt">
+      <h3>Gegrillte Spezialitäten <span>grilled specialties</span></h3>
+      <p class="notiz">mit Reis + € 2,00 · with rice + € 2,00</p>
+      <div class="fotos">
+        <figure><img src="img/huhn.jpg" alt="Gegrillte Hühnerkeulen" loading="lazy"><figcaption><span>110</span> Gegrillte Hühnerkeulen</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">110</span><span class="gericht"><b>Gegrillte Hühnerkeulen mit Teriyaki-Sauce <sup>AFN</sup></b><i>煎鸡腿</i><small>ausgelöst</small><em>grilled boneless chicken thighs with teriyaki sauce</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">111</span><span class="gericht"><b>Lachs gegrillt mit Gemüse <sup>ADFN</sup></b><i>煎三文鱼</i><em>grilled salmon with vegetables</em></span><span class="preis">€ 14,50</span></li>
+        <li><span class="nr">112</span><span class="gericht"><b>Gegrillter Lachs mit Eierreis <sup>ACDFN</sup></b><i>三文鱼炒饭</i><em>grilled salmon with fried rice</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">113</span><span class="gericht"><b>Gegrillter Lachs mit gebratenen Nudeln <sup>ADFN</sup></b><i>三文鱼炒面</i><em>grilled salmon with fried noodles</em></span><span class="preis">€ 13,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="knusper">
+      <h3>Knusperklassiker <span>crispy classics</span></h3>
+      <ul class="karte">
+        <li><span class="nr">115</span><span class="gericht"><b>Hühnerschnitzel mit Reis oder Pommes und Salat <sup>AC</sup></b><i>炸鸡排配米饭(薯条)+沙拉</i><em>chicken schnitzel (cutlet) with rice or fries and salad</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">116</span><span class="gericht"><b>Gebackenes Pangasiusfilet mit Reis oder Pommes und Salat <sup>ACD</sup></b><i>炸鱼排配米饭(薯条)+沙拉</i><em>fried pangasius fillet with rice or fries and salad</em></span><span class="preis">€ 14,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="spezialitaeten">
+      <h3>Spezialitäten <span>specialties</span></h3>
+      <p class="notiz">mit Reis + € 2,00 · with rice + € 2,00</p>
+      <div class="fotos">
+        <figure><img src="img/wok.jpg" alt="Gan Bian Rindfleisch" loading="lazy"><figcaption><span>94</span> Gan Bian Rindfleisch</figcaption></figure>
+        <figure><img src="img/sk-93.jpg" alt="Bulgogi" loading="lazy"><figcaption><span>93</span> Bulgogi</figcaption></figure>
+        <figure><img src="img/sk-96.jpg" alt="Mapo Tofu" loading="lazy"><figcaption><span>96</span> Mapo Tofu</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">90</span><span class="gericht"><b>Acht Schätze <sup>AEF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>八宝辣酱</i><em>eight treasures</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">91</span><span class="gericht"><b>Ente Acht Schätze <sup>AEF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>八宝鸭</i><em>eight treasures with crispy duck</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">92</span><span class="gericht"><b>Gan Bian Hühnerfleisch <sup>AFN</sup></b><i>干煸鸡肉</i><em>gan bian chicken</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">93</span><span class="gericht"><b>Bulgogi nach koreanischer Art <sup>AFN</sup></b><i>韓国烤肉</i><em>korean-style BBQ beef</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">94</span><span class="gericht"><b>Gan Bian Rindfleisch <sup>AFN</sup></b><i>干煸牛肉</i><em>gan bian beef</em></span><span class="preis">€ 16,90</span></li>
+        <li><span class="nr">95</span><span class="gericht"><b>Glücksbiss aus der feurigen Tiefe <sup>ADL</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>酸菜鱼片</i><small>gekochter Fisch in Scheiben mit Sauerkraut und Chili</small><em>poached fish slices with pickled cabbage and chili</em></span><span class="preis">€ 21,90</span></li>
+        <li><span class="nr">96</span><span class="gericht"><b>Mapo Tofu nach chinesischer Art <sup>AF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>麻婆豆腐</i><small>Tofu mit Szechuanpfeffer</small><em>tofu with sichuan pepper</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">97</span><span class="gericht"><b>Yuxiang Aubergine <sup>AF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>鱼香茄子</i><small>Melanzani nach Yuxiang-Art</small><em>yuxiang-style eggplant</em></span><span class="preis">€ 13,90</span></li>
+      </ul>
+    </section>
+    <h2 class="abschnitt" id="reis-nudeln">Reis &amp; Nudeln <span>Rice &amp; Noodles</span></h2>
+    <section class="gruppe speisen" id="eierreis">
+      <h3>Gebratener Eierreis <span>egg fried rice</span></h3>
+      <ul class="karte">
+        <li><span class="nr">120</span><span class="gericht"><b>mit Gemüse <sup>ACF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>蔬菜炒饭</i><em>with vegetables</em></span><span class="preis">€ 10,60</span></li>
+        <li><span class="nr">121</span><span class="gericht"><b>mit Hühnerfleisch <sup>ACF</sup></b><i>鸡肉炒饭</i><em>with chicken</em></span><span class="preis">€ 11,90</span></li>
+        <li><span class="nr">122</span><span class="gericht"><b>mit knusprigem Huhn <sup>ACF</sup></b><i>香酥鸡炒饭</i><em>with crispy chicken</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">123</span><span class="gericht"><b>mit Rind und Curry <sup>AC</sup></b><i>咖喱牛肉炒饭</i><em>with beef and curry</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">124</span><span class="gericht"><b>mit Rindfleisch <sup>ACF</sup></b><i>牛肉炒饭</i><em>with beef</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">125</span><span class="gericht"><b>mit knuspriger Ente <sup>ACF</sup></b><i>香酥鸭炒饭</i><em>with crispy duck</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">126</span><span class="gericht"><b>mit Garnelen <sup>ABCF</sup></b><i>大虾炒饭</i><em>with shrimps</em></span><span class="preis">€ 15,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="nudeln">
+      <h3>Gebratene Nudeln <span>fried noodles</span></h3>
+      <ul class="karte">
+        <li><span class="nr">130</span><span class="gericht"><b>mit Gemüse <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>蔬菜炒面</i><em>with vegetables</em></span><span class="preis">€ 10,60</span></li>
+        <li><span class="nr">131</span><span class="gericht"><b>mit Hühnerfleisch <sup>AF</sup></b><i>鸡肉炒面</i><em>with chicken</em></span><span class="preis">€ 11,90</span></li>
+        <li><span class="nr">132</span><span class="gericht"><b>mit knusprigem Huhn <sup>AF</sup></b><i>香酥鸡炒面</i><em>with crispy chicken</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">133</span><span class="gericht"><b>mit Rindfleisch <sup>AF</sup></b><i>牛肉炒面</i><em>with beef</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">134</span><span class="gericht"><b>mit Rind und Curry <sup>AC</sup></b><i>咖喱牛肉炒面</i><em>with beef and curry</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">135</span><span class="gericht"><b>mit knuspriger Ente <sup>AF</sup></b><i>香酥鸭炒面</i><em>with crispy duck</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">136</span><span class="gericht"><b>mit Garnelen <sup>ABF</sup></b><i>大虾炒面</i><em>with shrimp</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">137</span><span class="gericht"><b>Zhá Jiàng Miàn <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>炸酱面</i><small>hausgemachte Nudeln mit Sojabohnenpaste und Gurke</small><em>homemade noodles with fried bean sauce and cucumber</em></span><span class="preis">€ 15,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="ramen">
+      <h3>Ramen <span>ramen</span></h3>
+      <p class="notiz">mit Udon-Nudeln + € 1,00 · with udon noodles + € 1,00</p>
+      <ul class="karte">
+        <li><span class="nr">140</span><span class="gericht"><b>mit Miso <sup>ACF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>味噌汤面</i><em>with miso</em></span><span class="preis">€ 12,90</span></li>
+        <li><span class="nr">141</span><span class="gericht"><b>mit Rindfleisch <sup>ACF</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>牛肉汤面</i><em>with beef</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">142</span><span class="gericht"><b>mit Meeresfrüchten und roter Thai-Currysauce <sup>ABCDGR</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><i>海鲜汤面</i><em>with seafood and red thai curry sauce</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">143</span><span class="gericht"><b>mit knusprigem Huhn <sup>ACF</sup></b><i>香酥鸡汤面</i><em>with crispy chicken</em></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">144</span><span class="gericht"><b>mit knuspriger Ente <sup>ACF</sup></b><i>香酥鸭汤面</i><em>with crispy duck</em></span><span class="preis">€ 14,90</span></li>
+      </ul>
+    </section>
+    <h2 class="abschnitt" id="sushi-maki">Sushi &amp; Maki <span>Sushi &amp; Maki</span></h2>
+    <section class="gruppe speisen" id="sushi">
+      <h3>Sushi <span>sushi</span></h3>
+      <p class="notiz">Sojasauce enthält Weizen + Soja (AF) · soy sauce contains wheat + soy (AF)</p>
+      <div class="fotos">
+        <figure><img src="img/sk-j4.jpg" alt="Sushi Set Groß" loading="lazy"><figcaption><span>J4</span> Sushi Set Groß</figcaption></figure>
+        <figure><img src="img/sushi.jpg" alt="Sashimi-Sushi-Teller" loading="lazy"><figcaption><span>J11</span> Sashimi-Sushi-Teller</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">J1</span><span class="gericht"><b>Sushi Set Mini <sup>BD</sup></b><small>4x Sushi, 3x Maki</small></span><span class="preis">€ 7,90</span></li>
+        <li><span class="nr">J2</span><span class="gericht"><b>Sushi Set Klein <sup>BD</sup></b><small>6x Sushi, 3x Maki</small></span><span class="preis">€ 9,90</span></li>
+        <li><span class="nr">J3</span><span class="gericht"><b>Sushi Set Mittel <sup>BD</sup></b><small>8x Sushi, 3x Maki</small></span><span class="preis">€ 11,90</span></li>
+        <li><span class="nr">J4</span><span class="gericht"><b>Sushi Set Groß <sup>BD</sup></b><small>10x Sushi, 3x Maki</small></span><span class="preis">€ 14,90</span></li>
+        <li><span class="nr">J5</span><span class="gericht"><b>Sushi Veggie Mix <sup>N</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><small>3x Avocado, 3x Gurken, 3x Oshinko</small><em>3x avocado, 3x cucumber, 3x oshinko</em></span><span class="preis">€ 12,50</span></li>
+        <li><span class="nr">J6</span><span class="gericht"><b>Sake Set Klein <sup>D</sup></b><small>6x Lachs Sushi, 3x Lachs Maki</small><em>6x salmon sushi, 3x salmon maki</em></span><span class="preis">€ 11,90</span></li>
+        <li><span class="nr">J7</span><span class="gericht"><b>Sake Set Groß <sup>D</sup></b><small>9x Lachs Sushi, 6x Lachs Maki</small><em>9x salmon sushi, 6x salmon maki</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">J8</span><span class="gericht"><b>Ebi Nigiri Klein <sup>B</sup></b><small>6x Shrimp Nigiri</small><em>6x shrimp nigiri</em></span><span class="preis">€ 7,50</span></li>
+        <li><span class="nr">J9</span><span class="gericht"><b>Ebi Nigiri Groß <sup>B</sup></b><small>9x Shrimp Nigiri</small><em>9x shrimp nigiri</em></span><span class="preis">€ 10,90</span></li>
+        <li><span class="nr">J10</span><span class="gericht"><b>Sake Sashimi Set <sup>D</sup></b><small>6x Lachs Sashimi, 6x Lachs Maki</small><em>6x salmon sashimi, 6x salmon maki</em></span><span class="preis">€ 13,90</span></li>
+        <li><span class="nr">J11</span><span class="gericht"><b>Sashimi-Sushi-Teller <sup>DN</sup></b><small>6x Lachs Sashimi, 5x Lachs Sushi, 8x Avocado Maki</small><em>6x salmon sashimi, 5x salmon sushi, 8x avocado maki</em></span><span class="preis">€ 24,90</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="maki">
+      <h3>Maki <span>maki</span></h3>
+      <p class="notiz">Sojasauce enthält Weizen + Soja (AF) · soy sauce contains wheat + soy (AF)</p>
+      <div class="fotos">
+        <figure><img src="img/sk-j25.jpg" alt="Maki Mix Classic" loading="lazy"><figcaption><span>J25</span> Maki Mix Classic</figcaption></figure>
+        <figure><img src="img/sk-j27.jpg" alt="Sake Philadelphia Roll" loading="lazy"><figcaption><span>J27</span> Sake Philadelphia Roll</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">J20</span><span class="gericht"><b>Kappa Maki</b><small>6x Gurken Maki</small><em>6x cucumber maki</em></span><span class="preis">€ 4,50</span></li>
+        <li><span class="nr">J21</span><span class="gericht"><b>Avocado Uramaki <sup>N</sup></b><small>6x Avocado Inside-out-Rolle</small><em>6x avocado inside-out rolls</em></span><span class="preis">€ 5,50</span></li>
+        <li><span class="nr">J22</span><span class="gericht"><b>Oshinko Maki</b><small>6x Maki mit jap. eingelegtem Rettich</small><em>6x maki with jap. pickled radish</em></span><span class="preis">€ 4,90</span></li>
+        <li><span class="nr">J23</span><span class="gericht"><b>Futo Maki</b><small>8x „Große Rolle“ mit Avocado, Gurken, Salat, Oshinko</small><em>8x “large rolls” with avocado, cucumber, lettuce, oshinko</em></span><span class="preis">€ 11,50</span></li>
+        <li><span class="nr">J24</span><span class="gericht"><b>Sake Maki <sup>D</sup></b><small>6x Lachs Maki</small><em>6x salmon maki</em></span><span class="preis">€ 5,20</span></li>
+        <li><span class="nr">J25</span><span class="gericht"><b>Maki Mix Classic <sup>DN</sup></b><small>6x Avocado Maki, 6x Lachs Maki, 6x Gurken Maki</small><em>6x avocado maki, 6x salmon maki, 6x cucumber maki</em></span><span class="preis">€ 11,90</span></li>
+        <li><span class="nr">J26</span><span class="gericht"><b>California Maki <sup>BDN</sup></b><small>8x gefüllt mit Ebi, Surimi, Avocado</small><em>8x filled with shrimp, surimi, avocado</em></span><span class="preis">€ 9,20</span></li>
+        <li><span class="nr">J27</span><span class="gericht"><b>Sake Philadelphia Roll <sup>DGN</sup></b><small>8x gefüllt mit Avocado, Lachs, Frischkäse</small><em>8x filled with avocado, salmon, cream cheese</em></span><span class="preis">€ 9,20</span></li>
+        <li><span class="nr">J28</span><span class="gericht"><b>Avocado Sesam Roll <sup>DN</sup></b><small>6x mit Avocado, Sesam, Lachsscheibe</small><em>6x with avocado, sesame, salmon</em></span><span class="preis">€ 9,90</span></li>
+        <li><span class="nr">J29</span><span class="gericht"><b>Avocado Sake Roll <sup>BDN</sup></b><small>6x mit Avocado, Lachsscheibe, Ebi, Surimi, Gurken</small><em>6x with avocado, salmon, shrimp, surimi, cucumber</em></span><span class="preis">€ 9,90</span></li>
+        <li><span class="nr">J30</span><span class="gericht"><b>Ebi Tempura Avocado <sup>ABCN</sup></b><small>8x mit Tempura-Garnelen, Avocado</small><em>8x tempura shrimp, avocado</em></span><span class="preis">€ 9,90</span></li>
+        <li><span class="nr">J31</span><span class="gericht"><b>Hühner Tempura Avocado <sup>A</sup></b><small>8x mit knusprigem Huhn, Avocado &amp; Sweet Chili Sauce</small><em>8x with crispy chicken, avocado &amp; sweet chili sauce</em></span><span class="preis">€ 7,50</span></li>
+        <li><span class="nr">J32</span><span class="gericht"><b>Ente Tempura <sup>AF</sup></b><small>8x mit knuspriger Ente, Gurken &amp; süßer Bohnensauce</small><em>8x with crispy duck, cucumber &amp; sweet bean sauce</em></span><span class="preis">€ 10,20</span></li>
+        <li><span class="nr">J33</span><span class="gericht"><b>Veggie Roll <sup>AN</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><small>6x mit Avocado, Sesam, Gurken</small><em>6x with avocado, sesame and cucumber</em></span><span class="preis">€ 7,50</span></li>
+      </ul>
+    </section>
+    <h2 class="abschnitt" id="bento">Bento <span>Bento</span></h2>
+    <section class="gruppe speisen" id="bentoboxen">
+      <div class="fotos">
+        <figure><img src="img/sk-b1.jpg" alt="Veggie Bento" loading="lazy"><figcaption><span>B1</span> Veggie Bento</figcaption></figure>
+        <figure><img src="img/sk-b2.jpg" alt="Rindfleisch Bento" loading="lazy"><figcaption><span>B2</span> Rindfleisch Bento</figcaption></figure>
+        <figure><img src="img/sk-b3.jpg" alt="Lachs Bento" loading="lazy"><figcaption><span>B3</span> Lachs Bento</figcaption></figure>
+        <figure><img src="img/bento.jpg" alt="Sushi &amp; Maki Bento" loading="lazy"><figcaption><span>B5</span> Sushi &amp; Maki Bento</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">B1</span><span class="gericht"><b>Veggie Bento <sup>ACFGNO</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><small>pik. Suppe, pik. Salat, 3x Gurken Maki, 3x Avocado Maki, Thai Tofu, Lychee-Kompott</small><em>hot &amp; sour soup, spicy cabbage salad, 3x cucumber maki, 3x avocado maki, thai tofu, lychee compote</em></span><span class="preis">€ 15,90</span></li>
+        <li><span class="nr">B2</span><span class="gericht"><b>Rindfleisch Bento <sup>ACDFNO</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><small>pik. Suppe, pik. Salat, 3x Gurken Maki, 3x Lachs Sushi, Bulgogi, Lychee-Kompott</small><em>hot &amp; sour soup, spicy cabbage salad, 3x cucumber maki, 3x salmon sushi, bulgogi, lychee compote</em></span><span class="preis">€ 16,90</span></li>
+        <li><span class="nr">B3</span><span class="gericht"><b>Lachs Bento <sup>ACDFNO</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><small>pik. Suppe, pik. Salat, 3x Gurken Maki, 3x Lachs Sushi, Lachs gegrillt, Lychee-Kompott</small><em>hot &amp; sour soup, spicy cabbage salad, 3x cucumber maki, 3x salmon sushi, grilled salmon, lychee compote</em></span><span class="preis">€ 16,90</span></li>
+        <li><span class="nr">B4</span><span class="gericht"><b>Ente Bento <sup>ACDFNO</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><small>pik. Suppe, pik. Salat, 3x Gurken Maki, 3x Lachs Sushi, knusprige Ente, Lychee-Kompott</small><em>hot &amp; sour soup, spicy cabbage salad, 3x cucumber maki, 3x salmon sushi, crispy duck, lychee compote</em></span><span class="preis">€ 16,90</span></li>
+        <li><span class="nr">B5</span><span class="gericht"><b>Sushi &amp; Maki Bento <sup>ACDFNO</sup><span class="ic scharf" role="img" aria-label="scharf" title="scharf"></span></b><small>pik. Suppe, pik. Salat, 6x Avocado Maki, 6x Lachs Sushi, Lychee-Kompott</small><em>hot &amp; sour soup, spicy cabbage salad, 6x avocado maki, 6x salmon sushi, lychee compote</em></span><span class="preis">€ 16,90</span></li>
+      </ul>
+    </section>
+    <h2 class="abschnitt" id="beilagen-desserts">Beilagen &amp; Desserts <span>Sides &amp; Desserts</span></h2>
+    <section class="gruppe speisen" id="beilagen">
+      <h3>Beilagen <span>side dishes</span></h3>
+      <ul class="karte">
+        <li><span class="nr">150</span><span class="gericht"><b>Jasminreis<span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>白饭</i><em>jasmine rice</em></span><span class="preis">€ 2,00</span></li>
+        <li><span class="nr">151</span><span class="gericht"><b>Sushi Reis<span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>寿司饭</i><em>sushi rice</em></span><span class="preis">€ 2,80</span></li>
+        <li><span class="nr">152</span><span class="gericht"><b>Gebratener Eierreis <sup>ACF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>小炒饭</i><em>egg fried rice</em></span><span class="preis">€ 4,90</span></li>
+        <li><span class="nr">153</span><span class="gericht"><b>Gebratene Nudeln <sup>AF</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>小炒面</i><em>fried noodles</em></span><span class="preis">€ 4,90</span></li>
+        <li><span class="nr">154</span><span class="gericht"><b>Pommes frites<span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>薯条</i><em>french fries</em></span><span class="preis">€ 3,50</span></li>
+      </ul>
+    </section>
+    <section class="gruppe speisen" id="nachspeisen">
+      <h3>Nachspeisen <span>desserts</span></h3>
+      <div class="fotos">
+        <figure><img src="img/sesam.jpg" alt="Sesambällchen" loading="lazy"><figcaption><span>D5</span> Sesambällchen</figcaption></figure>
+        <figure><img src="img/sk-d6.jpg" alt="Schokohupf" loading="lazy"><figcaption><span>D6</span> Schokohupf</figcaption></figure>
+      </div>
+      <ul class="karte">
+        <li><span class="nr">D1</span><span class="gericht"><b>Gebackene Banane mit Honig <sup>A</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>炸香蕉</i><em>deep-fried banana with honey</em></span><span class="preis">€ 4,50</span></li>
+        <li><span class="nr">D2</span><span class="gericht"><b>Gebackener Früchte-Mix mit Honig <sup>A</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>炸水果</i><em>deep-fried fruit mix with honey</em></span><span class="preis">€ 4,60</span></li>
+        <li><span class="nr">D3</span><span class="gericht"><b>Gebackene Äpfel mit Honig <sup>A</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>炸苹果</i><em>deep-fried apples with honey</em></span><span class="preis">€ 4,50</span></li>
+        <li><span class="nr">D4</span><span class="gericht"><b>Lychee-Kompott<span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>糖水荔枝</i><em>lychee compote</em></span><span class="preis">€ 3,90</span></li>
+        <li><span class="nr">D5</span><span class="gericht"><b>Sesambällchen mit roter Bohnenpaste <sup>N</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>芝麻球</i><em>sesame balls with red bean paste</em></span><span class="preis">€ 5,50</span></li>
+        <li><span class="nr">D6</span><span class="gericht"><b>Schokohupf mit Schlagobers <sup>ACG</sup><span class="ic vegi" role="img" aria-label="vegetarisch" title="vegetarisch"></span></b><i>巧克力蛋糕</i><em>chocolate bundt cake with whipped cream</em></span><span class="preis">€ 4,50</span></li>
+      </ul>
+    </section>
+
+    <section class="gruppe allergene" id="allergene">
+      <h3>Allergeninformation <span>allergens</span></h3>
+      <p class="notiz">gemäß Codex-Empfehlung · Buchstaben in Klammern (…) kennzeichnen mögliche Spuren des jeweiligen Allergens.</p>
+      <dl class="allergenliste">
+        <div><dt>A</dt><dd>glutenhaltiges Getreide</dd></div>
+        <div><dt>B</dt><dd>Krebstiere</dd></div>
+        <div><dt>C</dt><dd>Ei</dd></div>
+        <div><dt>D</dt><dd>Fisch</dd></div>
+        <div><dt>E</dt><dd>Erdnuss</dd></div>
+        <div><dt>F</dt><dd>Soja</dd></div>
+        <div><dt>G</dt><dd>Milch oder Laktose</dd></div>
+        <div><dt>H</dt><dd>Schalenfrüchte</dd></div>
+        <div><dt>L</dt><dd>Sellerie</dd></div>
+        <div><dt>M</dt><dd>Senf</dd></div>
+        <div><dt>N</dt><dd>Sesam</dd></div>
+        <div><dt>O</dt><dd>Sulfite</dd></div>
+        <div><dt>P</dt><dd>Lupinen</dd></div>
+        <div><dt>R</dt><dd>Weichtiere</dd></div>
+      </dl>
+      <p class="kleingedruckt">Wir legen großen Wert auf die korrekte Kennzeichnung und Qualität unserer Speisen. Trotz sorgfältiger Zubereitung können Spuren weiterer Allergene durch Kreuzkontakt nicht vollständig ausgeschlossen werden. Bei Fragen oder besonderen Wünschen sprechen Sie gerne unser Team an.</p>
+      <p class="kleingedruckt">We place great importance on the correct labelling and quality of our dishes. Despite careful preparation, traces of other allergens due to cross-contact cannot be completely ruled out. If you have any questions or special requests, please speak to our team.</p>
+      <p class="kleingedruckt">Alle Abbildungen dienen als Referenz, die servierte Speise kann leicht abweichen. · All pictures are for reference; the dish served may differ slightly.</p>
+    </section>
+
+    <p class="hinweis">Alle Preise in Euro inkl. MwSt. · All prices in euro incl. VAT</p>
+    <p class="mitte"><a class="zurueck" href="index.html">← Startseite</a></p>
+  </main>
+
+  <footer>
+    <p class="zh">回春园</p>
+    © Asia Haus Hui Chun Yuan
+  </footer>
+</body>
+</html>
