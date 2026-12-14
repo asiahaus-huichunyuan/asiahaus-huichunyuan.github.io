@@ -14,32 +14,23 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="kopf">
-    <img class="kranich" src="img/logo-kranich.jpg" alt="" width="150" height="150">
-    <p class="name">Asia Haus · Hui Chun Yuan</p>
-    <img class="schrift" src="img/logo-schrift.jpg" alt="回春园" width="1000" height="202">
-  </header>
+  <section class="buehne">
+    <!-- Diashow im Hintergrund: Bilder werden in style.css (.dias) festgelegt -->
+    <div class="dias" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="buehne-inhalt">
+      <img class="kranich" src="img/logo-kranich.jpg" alt="" width="150" height="150">
+      <p class="ort">Chinesisches Restaurant · Wien</p>
+      <h1 class="titel">Asia Haus <span>Hui Chun Yuan</span></h1>
+      <p class="zeichen" lang="zh-Hans">回春园</p>
+      <nav class="auswahl" aria-label="Karten">
+        <a class="knopf" href="speisekarte.html">Speisekarte<small>Menu · 菜单</small></a>
+        <a class="knopf" href="getraenke.html">Getränkekarte<small>Drinks · 饮料</small></a>
+      </nav>
+    </div>
+  </section>
   <div class="muster" aria-hidden="true"></div>
 
-  <main>
-    <div class="auswahl">
-      <a class="knopf" href="speisekarte.html">Speisekarte<small>Menu · 菜单</small></a>
-      <a class="knopf" href="getraenke.html">Getränkekarte<small>Drinks · 饮料</small></a>
-    </div>
-
-    <h2 class="abschnitt">Aus unserer Küche <span>From our kitchen</span></h2>
-
-    <div class="galerie">
-      <figure><div class="bild"><img src="img/dimsum.jpg" alt="Hausgemachte Baozi im Bambuskorb" width="700" height="673" loading="lazy"></div><figcaption>Hausgemachte Baozi<em>homemade bao</em></figcaption></figure>
-      <figure><div class="bild"><img src="img/sushi.jpg" alt="Sashimi-Sushi-Teller" width="700" height="437" loading="lazy"></div><figcaption>Sashimi-Sushi-Teller<em>sashimi &amp; sushi platter</em></figcaption></figure>
-      <figure><div class="bild"><img src="img/wok.jpg" alt="Gan Bian Rindfleisch" width="700" height="684" loading="lazy"></div><figcaption>Gan Bian Rindfleisch<em>gan bian beef</em></figcaption></figure>
-      <figure><div class="bild"><img src="img/bento.jpg" alt="Sushi und Maki Bento" width="700" height="445" loading="lazy"></div><figcaption>Sushi &amp; Maki Bento<em>sushi &amp; maki bento</em></figcaption></figure>
-      <figure><div class="bild"><img src="img/garnelen.jpg" alt="Garnelenspieße" width="700" height="495" loading="lazy"></div><figcaption>Garnelenspieße<em>shrimp skewers with teriyaki sauce</em></figcaption></figure>
-      <figure><div class="bild"><img src="img/scharf.jpg" alt="Pochiertes Rindfleisch im Chiliöl" width="700" height="697" loading="lazy"></div><figcaption>Rindfleisch im Chiliöl<em>poached beef in chili oil</em></figcaption></figure>
-      <figure><div class="bild"><img src="img/huhn.jpg" alt="Gegrillte Hühnerkeulen mit Teriyaki-Sauce" width="700" height="466" loading="lazy"></div><figcaption>Gegrillte Hühnerkeulen<em>grilled chicken teriyaki</em></figcaption></figure>
-      <figure><div class="bild"><img src="img/sesam.jpg" alt="Sesambällchen" width="700" height="599" loading="lazy"></div><figcaption>Sesambällchen<em>sesame balls with red bean paste</em></figcaption></figure>
-    </div>
-
+  <main class="start">
     <div class="infokarte">
       <h3>Mittagsmenü · Lunch Menu</h3>
       <p>Mo, Mi–Fr, 11:30–14:30 · ausgenommen Feiertage</p>
